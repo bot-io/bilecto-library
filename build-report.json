@@ -1,38 +1,117 @@
 {
-  "generatedAt": "2026-11-06T00:39:32.846Z",
+  "generatedAt": "2026-12-19T22:30:08.069Z",
   "report": [
     {
       "bookId": "pg84",
-      "rank": 1,
       "title": "Frankenstein; or, The modern Prometheus",
-      "author": "Mary Wollstonecraft Shelley",
-      "status": "partial",
-      "completion": 0.006573050492978787,
-      "done": 22,
-      "total": 3347,
-      "paragraphsPublished": 9,
-      "artifactBytes": 2505
+      "status": "queued",
+      "done": 0,
+      "total": null
     },
     {
       "bookId": "pg1342",
+      "rank": 2,
       "title": "Pride and Prejudice",
-      "status": "queued",
-      "done": 0,
-      "total": null
+      "author": "Jane Austen",
+      "status": "complete",
+      "completion": 1,
+      "done": 6610,
+      "total": 6610,
+      "paragraphsPublished": 2509,
+      "artifactBytes": 1694635,
+      "langs": {
+        "es": {
+          "status": "complete",
+          "completion": 1,
+          "done": 6610,
+          "total": 6610,
+          "artifactBytes": 1694635
+        },
+        "fr": {
+          "status": "complete",
+          "completion": 1,
+          "done": 6610,
+          "total": 6610,
+          "artifactBytes": 1763746
+        },
+        "bg": {
+          "status": "queued",
+          "completion": 0,
+          "done": 0,
+          "total": 6610,
+          "artifactBytes": 0
+        }
+      }
     },
     {
       "bookId": "pg2701",
+      "rank": 3,
       "title": "Moby Dick; Or, The Whale",
-      "status": "queued",
-      "done": 0,
-      "total": null
+      "author": "Herman Melville",
+      "status": "complete",
+      "completion": 1,
+      "done": 10225,
+      "total": 10225,
+      "paragraphsPublished": 2814,
+      "artifactBytes": 2860610,
+      "langs": {
+        "es": {
+          "status": "complete",
+          "completion": 1,
+          "done": 10225,
+          "total": 10225,
+          "artifactBytes": 2860610
+        },
+        "fr": {
+          "status": "partial",
+          "completion": 0.1663,
+          "done": 1700,
+          "total": 10225,
+          "artifactBytes": 424008
+        },
+        "bg": {
+          "status": "queued",
+          "completion": 0,
+          "done": 0,
+          "total": 10225,
+          "artifactBytes": 0
+        }
+      }
     },
     {
       "bookId": "pg11",
+      "rank": 4,
       "title": "Alice's Adventures in Wonderland",
-      "status": "queued",
-      "done": 0,
-      "total": null
+      "author": "Lewis Carroll",
+      "status": "complete",
+      "completion": 1,
+      "done": 1692,
+      "total": 1692,
+      "paragraphsPublished": 817,
+      "artifactBytes": 367149,
+      "langs": {
+        "es": {
+          "status": "complete",
+          "completion": 1,
+          "done": 1692,
+          "total": 1692,
+          "artifactBytes": 367149
+        },
+        "fr": {
+          "status": "complete",
+          "completion": 1,
+          "done": 1692,
+          "total": 1692,
+          "artifactBytes": 379237
+        },
+        "bg": {
+          "status": "partial",
+          "completion": 0.0355,
+          "done": 60,
+          "total": 1692,
+          "artifactBytes": 14417
+        }
+      }
     },
     {
       "bookId": "pg1661",
@@ -64,17 +143,73 @@
     },
     {
       "bookId": "pg174",
+      "rank": 9,
       "title": "The Picture of Dorian Gray",
-      "status": "queued",
-      "done": 0,
-      "total": null
+      "author": "Oscar Wilde",
+      "status": "complete",
+      "completion": 1,
+      "done": 6572,
+      "total": 6572,
+      "paragraphsPublished": 1525,
+      "artifactBytes": 1080309,
+      "langs": {
+        "es": {
+          "status": "complete",
+          "completion": 1,
+          "done": 6572,
+          "total": 6572,
+          "artifactBytes": 1080309
+        },
+        "fr": {
+          "status": "complete",
+          "completion": 1,
+          "done": 6572,
+          "total": 6572,
+          "artifactBytes": 1122272
+        },
+        "bg": {
+          "status": "queued",
+          "completion": 0,
+          "done": 0,
+          "total": 6572,
+          "artifactBytes": 0
+        }
+      }
     },
     {
       "bookId": "pg98",
+      "rank": 10,
       "title": "A Tale of Two Cities",
-      "status": "queued",
-      "done": 0,
-      "total": null
+      "author": "Charles Dickens",
+      "status": "complete",
+      "completion": 1,
+      "done": 7908,
+      "total": 7908,
+      "paragraphsPublished": 3327,
+      "artifactBytes": 1836529,
+      "langs": {
+        "es": {
+          "status": "complete",
+          "completion": 1,
+          "done": 7908,
+          "total": 7908,
+          "artifactBytes": 1836529
+        },
+        "fr": {
+          "status": "complete",
+          "completion": 1,
+          "done": 7908,
+          "total": 7908,
+          "artifactBytes": 1905523
+        },
+        "bg": {
+          "status": "queued",
+          "completion": 0,
+          "done": 0,
+          "total": 7908,
+          "artifactBytes": 0
+        }
+      }
     },
     {
       "bookId": "pg43",
@@ -99,15 +234,10 @@
     },
     {
       "bookId": "pg1952",
-      "rank": 14,
       "title": "The Yellow Wallpaper",
-      "author": "Charlotte Perkins Gilman",
-      "status": "partial",
-      "completion": 0.010256410256410256,
-      "done": 4,
-      "total": 390,
-      "paragraphsPublished": 4,
-      "artifactBytes": 1198
+      "status": "queued",
+      "done": 0,
+      "total": null
     },
     {
       "bookId": "pg1513",
@@ -153,10 +283,38 @@
     },
     {
       "bookId": "pg74",
+      "rank": 21,
       "title": "The Adventures of Tom Sawyer, Complete",
-      "status": "queued",
-      "done": 0,
-      "total": null
+      "author": "Mark Twain",
+      "status": "complete",
+      "completion": 1,
+      "done": 5402,
+      "total": 5402,
+      "paragraphsPublished": 2102,
+      "artifactBytes": 1002138,
+      "langs": {
+        "es": {
+          "status": "complete",
+          "completion": 1,
+          "done": 5402,
+          "total": 5402,
+          "artifactBytes": 1002138
+        },
+        "fr": {
+          "status": "complete",
+          "completion": 1,
+          "done": 5402,
+          "total": 5402,
+          "artifactBytes": 1048050
+        },
+        "bg": {
+          "status": "queued",
+          "completion": 0,
+          "done": 0,
+          "total": 5402,
+          "artifactBytes": 0
+        }
+      }
     },
     {
       "bookId": "pg2600",
@@ -258,10 +416,38 @@
     },
     {
       "bookId": "pg120",
+      "rank": 36,
       "title": "Treasure Island",
-      "status": "queued",
-      "done": 0,
-      "total": null
+      "author": "Robert Louis Stevenson",
+      "status": "complete",
+      "completion": 1,
+      "done": 4183,
+      "total": 4183,
+      "paragraphsPublished": 1436,
+      "artifactBytes": 894569,
+      "langs": {
+        "es": {
+          "status": "complete",
+          "completion": 1,
+          "done": 4183,
+          "total": 4183,
+          "artifactBytes": 894569
+        },
+        "fr": {
+          "status": "complete",
+          "completion": 1,
+          "done": 4183,
+          "total": 4183,
+          "artifactBytes": 932255
+        },
+        "bg": {
+          "status": "queued",
+          "completion": 0,
+          "done": 0,
+          "total": 4183,
+          "artifactBytes": 0
+        }
+      }
     },
     {
       "bookId": "pg35",
